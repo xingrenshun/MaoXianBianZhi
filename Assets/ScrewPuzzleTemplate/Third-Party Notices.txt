@@ -1,0 +1,6 @@
+Use of third-party art assets:
+Screw model from https://www.cgtrader.com/free-3d-models/various/various-models/nuts-and-bolts-3d-models-free-download (free for commercial use)
+Some UI (with modification) from https://kenney.nl/assets/puzzle-pack-2 and https://kenney.nl/assets/game-icons	(CC0 license)
+
+Unity Library dependency:
+TextMeshPro

@@ -1,0 +1,104 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &1873136921653850747
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2918151143267643613}
+  - component: {fileID: 1949056215843357245}
+  - component: {fileID: 7817063713705825421}
+  - component: {fileID: 4083482198742484659}
+  m_Layer: 0
+  m_Name: Helper
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2918151143267643613
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1873136921653850747}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1949056215843357245
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1873136921653850747}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 21c4b52047cc5d741ad0261d40e83e07, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  yellowMat: {fileID: 2100000, guid: 42180a46f04bab647a0a18519b9610f6, type: 2}
+  greenMat: {fileID: 2100000, guid: ffe627f068d1eb14297baccd4d61b5df, type: 2}
+  redMat: {fileID: 2100000, guid: c0c0a20d7e68d2144abead7facba5b49, type: 2}
+  purpleMat: {fileID: 2100000, guid: 0b303ed43b51ba7469e6cfca2e48cf2d, type: 2}
+  blueMat: {fileID: 2100000, guid: f9ed377ac6d63644dabd98dc32f407ed, type: 2}
+  grayMat: {fileID: 2100000, guid: ea75a3d9976ae544bb770a5df25042a8, type: 2}
+  brownMat: {fileID: 2100000, guid: 0457e6b20a826e3479966ecfc2eda384, type: 2}
+  orangeMat: {fileID: 2100000, guid: a1e850197ecf46943bc608d751aaad0a, type: 2}
+  pinkMat: {fileID: 2100000, guid: 25560ea40cdb1d54fa335f6440140773, type: 2}
+  autoAssignColors: 0000000001000000020000000300000004000000
+--- !u!114 &7817063713705825421
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1873136921653850747}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d2733ea24d27f5d44806c58fa25c0fbd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  yellowBoxSprite: {fileID: 21300000, guid: 4e2d3fd71726773418114e89c799fc20, type: 3}
+  greenBoxSprite: {fileID: 21300000, guid: 07a5af30b0bfbe74badd698c722dd671, type: 3}
+  redBoxSprite: {fileID: 21300000, guid: beea0c04405f854449ddb9bfee818142, type: 3}
+  purpleBoxSprite: {fileID: 21300000, guid: 07a22577b768a8143bf967dd648bd925, type: 3}
+  blueBoxSprite: {fileID: 21300000, guid: 7c058362922807a479fc0e2128f3e01d, type: 3}
+  grayBoxSprite: {fileID: 21300000, guid: 2f972c43a98f8df43af1ba871ca964b4, type: 3}
+  brownBoxSprite: {fileID: 21300000, guid: 1234d2825bf69534f9a3e84676de03d0, type: 3}
+  orangeBoxSprite: {fileID: 21300000, guid: 1df14220a9904d54aa82cef08936770a, type: 3}
+  pinkBoxSprite: {fileID: 21300000, guid: 56c4f57ada17866478f3e50f09acafe6, type: 3}
+  yellowScrewSprite: {fileID: 21300000, guid: 3a49cf4099a30744b8fed769643baed2, type: 3}
+  greenScrewSprite: {fileID: 21300000, guid: 9e02c9eec35aaf34ca5602d78b36f157, type: 3}
+  redScrewSprite: {fileID: 21300000, guid: 2d1b25ab1e893a74a8628c3882269909, type: 3}
+  purpleScrewSprite: {fileID: 21300000, guid: 79eb36ba4f0f0e14cabd8788c6e07c1d, type: 3}
+  blueScrewSprite: {fileID: 21300000, guid: f742a61512450b84d9f25949788b1c46, type: 3}
+  grayScrewSprite: {fileID: 21300000, guid: 1643899cf4c7bf94fa0d3bb528705dde, type: 3}
+  brownScrewSprite: {fileID: 21300000, guid: 18b54ac841abc7d43bf14457204a4ad5, type: 3}
+  orangeScrewSprite: {fileID: 21300000, guid: ded24c267d043da4a807838ebce59067, type: 3}
+  pinkScrewSprite: {fileID: 21300000, guid: b1b3b3e30a95d6440918190d1c7d3751, type: 3}
+  emptyScrewSprite: {fileID: 21300000, guid: c2995486ed3042a46bd7bc73a9b72627, type: 3}
+  lockedBoxSprite: {fileID: 21300000, guid: ce24eb8a58ddd084494cfcdefcb3df05, type: 3}
+  emptyBoxSprite: {fileID: 21300000, guid: 2e1840a7979998645858bf4806394ecf, type: 3}
+--- !u!114 &4083482198742484659
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1873136921653850747}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5c8ee89380f18b246ab08d5dae42b0da, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  worldParentObj: {fileID: 0}
